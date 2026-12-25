@@ -8,7 +8,7 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), tanp
 
 - **Top menu**: logo DikodeWorks dan tautan YouTube.
 - **Judul utama**: "Resilient tech talent for digital ecosystems".
-- **Our Expertise**: Automation, Agentic AI, Network Infrastructure, Systems Administration, Developer Operation, Software Engineering, Cyber Security.
+- **Our Expertise**: Automation, Agentic AI, Network Infrastructure, Systems Administration, Developer Operation, Software Engineering, Cyber Security. Tiap label menjadi merah saat disentuh kursor, dan jika diklik memunculkan balon penjelasan.
 - **About Us dan Contact Us**: profil singkat dan email contact@dikodeworks.id.
 
 ## Desain
