@@ -441,6 +441,7 @@
     /* Area body: batas kiri & kanan sejajar menu dan footer, putih transparan 50% */
     .body-panel { flex: 1 0 auto; width: min(1160px, calc(100% - 48px)); margin: 100px auto 16px; border-radius: 16px; background: rgba(255, 255, 255, .5); }
     .body-panel .hero { padding-top: 36px; }
+    .hero-inner > .hero-note { max-width: 34em; margin: 0 auto; font-size: 18px; line-height: 1.6; color: #333333; text-wrap: balance; }
     .foot-bottom { border-top: 0; padding: 0 0 16px; }
     @media (max-width: 760px) {
       .contact-grid { width: calc(100% - 32px); padding: 24px 18px; gap: 28px; }
@@ -451,6 +452,9 @@
       /* Ukuran huruf versi mobile */
       .brand { font-size: 21px; }
       .hero-inner > #hero-title { font-size: clamp(16px, calc((100vw - 48px) / 12), 40px); }
+      .hero-inner > #hero-title { margin: 20px auto 12px; }
+      .hero-inner > .hero-note { font-size: 15px; }
+      .body-panel .hero { padding-bottom: 0; }
       .expertise h2, .contact h2 { font-size: 20px; }
       .expertise-list { gap: 8px; }
       .exp-bubble { padding: 14px 16px; }
@@ -480,7 +484,8 @@
     <div class="body-panel">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <h1 id="hero-title"><span class="title-line">Resilient tech talent</span> <span class="title-line">for digital ecosystems</span></h1>
+        <h1 id="hero-title"><span class="title-line">Resilient tech talent</span> <span class="title-line">for digital ecosystems<span class="logo-dot title-dot" aria-hidden="true"></span></span></h1>
+        <p class="hero-note">We are a circle of IT practitioners who stay curious, build together, and help each other grow.</p>
       </div>
     </section>
 
