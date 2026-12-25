@@ -7,7 +7,7 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), deng
 ## Isi halaman
 
 - **Top menu**: logo DikodeWorks dan tautan YouTube.
-- **Judul utama**: "Resilient tech talent for digital ecosystems", dengan satu kalimat pengenalan komunitas di bawahnya.
+- **Judul utama**: "One community, every layer of technology stack.", dengan satu kalimat pengenalan komunitas di bawahnya.
 - **Our Expertise**: Automation, Agentic AI, Infrastructure, Systems Administration, Developer Operation, Apps Developer, Cyber Security. Tiap label menjadi merah saat disentuh kursor, dan jika diklik memunculkan balon penjelasan.
 - **Contributors**: Onno Center International, dengan logo di `images/onno-center.png`.
 - **About dan Contact**: profil singkat dan email contact@dikodeworks.id.
@@ -39,6 +39,7 @@ Setiap push ke branch `main` otomatis dipublikasikan ke GitHub Pages lewat `.git
 
 Versi ditulis di pesan commit, misalnya `v1.2`.
 
+- **v1.6** (25 Desember 2026): judul utama dan judul tab browser menjadi "One community, every layer of technology stack"; teks About disesuaikan.
 - **v1.5** (25 Desember 2026): About Us dan Contact Us diganti menjadi About dan Contact; judul tab browser menjadi "DikodeWorks - Professional community of IT practitioners"; logo Onno Center tertaut ke http://onnocenter.or.id.
 - **v1.4** (25 Desember 2026): bagian Contributors dengan logo Onno Center International.
 - **v1.3** (25 Desember 2026): kalimat pengenalan komunitas di bawah judul utama; titik merah berkedip di akhir judul utama.
