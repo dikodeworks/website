@@ -10,12 +10,12 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), deng
 - **Judul utama**: "Resilient tech talent for digital ecosystems", dengan satu kalimat pengenalan komunitas di bawahnya.
 - **Our Expertise**: Automation, Agentic AI, Infrastructure, Systems Administration, Developer Operation, Apps Developer, Cyber Security. Tiap label menjadi merah saat disentuh kursor, dan jika diklik memunculkan balon penjelasan.
 - **Contributors**: Onno Center International, dengan logo di `images/onno-center.png`.
-- **About Us dan Contact Us**: profil singkat dan email contact@dikodeworks.id.
+- **About dan Contact**: profil singkat dan email contact@dikodeworks.id.
 
 ## Desain
 
 - **Font**: Google Sans untuk semua teks, dimuat dari Google Fonts.
-- **Top menu dan kotak About Us / Contact Us**: sudut membulat 16px, warna soft smoke transparan 90% (`rgba(110, 118, 130, .1)`), blur 14px. Top menu tetap di atas layar saat halaman di-scroll.
+- **Top menu dan kotak About / Contact**: sudut membulat 16px, warna soft smoke transparan 90% (`rgba(110, 118, 130, .1)`), blur 14px. Top menu tetap di atas layar saat halaman di-scroll.
 - **Area body**: panel putih transparan 50% (`rgba(255, 255, 255, .5)`), sejajar dengan kedua kotak di atas.
 - **Latar**: titik-titik bergelombang abu-abu dan merah, digambar dengan canvas.
 - **Animasi**: hanya gelombang titik di latar dan titik merah yang berkedip di logo, judul utama, dan judul bagian. Keduanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
@@ -39,6 +39,7 @@ Setiap push ke branch `main` otomatis dipublikasikan ke GitHub Pages lewat `.git
 
 Versi ditulis di pesan commit, misalnya `v1.2`.
 
+- **v1.5** (25 Desember 2026): About Us dan Contact Us diganti menjadi About dan Contact.
 - **v1.4** (25 Desember 2026): bagian Contributors dengan logo Onno Center International.
 - **v1.3** (25 Desember 2026): kalimat pengenalan komunitas di bawah judul utama; titik merah berkedip di akhir judul utama.
 - **v1.2** (25 Desember 2026): penjelasan Infrastructure kini mencakup cloud dan on-premise; riwayat versi ditambahkan di README.
