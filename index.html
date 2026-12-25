@@ -432,6 +432,13 @@
     .exp-bubble::before { content: ""; position: absolute; top: -7px; left: var(--arrow, 50%); width: 12px; height: 12px; margin-left: -6px; background: #ffffff; border: solid var(--line); border-width: 1px 0 0 1px; transform: rotate(45deg); }
     .exp-bubble strong { display: block; font-size: 15px; font-weight: 600; color: #111111; }
     .exp-bubble p { margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #333333; }
+    /* Contributors */
+    .body-panel .expertise { padding-bottom: 40px; }
+    .contributors { padding: 0 0 40px; text-align: center; }
+    .contributors h2 { font-size: 24px; }
+    .contributor { margin: 12px 0 0; }
+    .contributor img { width: 210px; height: auto; margin: 0 auto; }
+    .contributor figcaption { margin-top: 4px; font-size: 15px; font-weight: 500; color: #111111; }
     /* About Us & Contact Us: kotak melayang seperti menu atas, soft smoke, transparan 90% */
     .contact { background: transparent; padding: 0 0 16px; }
     .contact-grid { padding: 32px 24px; border-radius: 16px; background: rgba(110, 118, 130, .1); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
@@ -447,7 +454,11 @@
       .contact-grid { width: calc(100% - 32px); padding: 24px 18px; gap: 28px; }
       .body-panel { width: calc(100% - 32px); margin: 84px auto 12px; }
       .body-panel .hero { padding-top: 12px; }
-      .body-panel .expertise { padding: 48px 0 56px; }
+      .body-panel .expertise { padding: 48px 0 32px; }
+      .contributors { padding-bottom: 28px; }
+      .contributors h2 { font-size: 20px; }
+      .contributor img { width: 170px; }
+      .contributor figcaption { font-size: 13px; }
       .body-panel .wrap { width: calc(100% - 16px); }
       /* Ukuran huruf versi mobile */
       .brand { font-size: 21px; }
@@ -522,6 +533,16 @@
             <div class="exp-bubble" id="exp-7" hidden><strong>Cyber Security</strong><p>Protecting systems and data by finding weak points early, hardening configurations, and preparing for incidents.</p></div>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section class="contributors" id="contributors" aria-labelledby="contributors-title">
+      <div class="wrap">
+        <h2 id="contributors-title"><span class="nowrap">Contributors<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
+        <figure class="contributor">
+          <img src="images/onno-center.png" width="849" height="376" alt="" />
+          <figcaption>Onno Center International</figcaption>
+        </figure>
       </div>
     </section>
 

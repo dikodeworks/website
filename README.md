@@ -2,13 +2,14 @@
 
 Website satu halaman untuk [DikodeWorks](https://dikodeworks.id/), komunitas profesional praktisi IT di bidang automation, AI, infrastruktur, software, dan security.
 
-Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), tanpa framework dan tanpa proses build.
+Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), dengan gambar di folder `images`, tanpa framework dan tanpa proses build.
 
 ## Isi halaman
 
 - **Top menu**: logo DikodeWorks dan tautan YouTube.
 - **Judul utama**: "Resilient tech talent for digital ecosystems", dengan satu kalimat pengenalan komunitas di bawahnya.
 - **Our Expertise**: Automation, Agentic AI, Infrastructure, Systems Administration, Developer Operation, Apps Developer, Cyber Security. Tiap label menjadi merah saat disentuh kursor, dan jika diklik memunculkan balon penjelasan.
+- **Contributors**: Onno Center International, dengan logo di `images/onno-center.png`.
 - **About Us dan Contact Us**: profil singkat dan email contact@dikodeworks.id.
 
 ## Desain
@@ -38,6 +39,7 @@ Setiap push ke branch `main` otomatis dipublikasikan ke GitHub Pages lewat `.git
 
 Versi ditulis di pesan commit, misalnya `v1.2`.
 
+- **v1.4** (25 Desember 2026): bagian Contributors dengan logo Onno Center International.
 - **v1.3** (25 Desember 2026): kalimat pengenalan komunitas di bawah judul utama; titik merah berkedip di akhir judul utama.
 - **v1.2** (25 Desember 2026): penjelasan Infrastructure kini mencakup cloud dan on-premise; riwayat versi ditambahkan di README.
 - **v1.1** (25 Desember 2026): Network Infrastructure diganti menjadi Infrastructure, Software Engineering menjadi Apps Developer.
