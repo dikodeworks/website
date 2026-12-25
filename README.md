@@ -39,7 +39,8 @@ Setiap push ke branch `main` otomatis dipublikasikan ke GitHub Pages lewat `.git
 
 Versi ditulis di pesan commit, misalnya `v1.2`.
 
-- **v1.6** (25 Desember 2026): judul utama dan judul tab browser menjadi "One community, every layer of technology stack"; teks About disesuaikan.
+- **v1.8** (25 Desember 2026): kalimat di bawah judul utama menjadi "IT professional practitioners".
+- **v1.7** (25 Desember 2026): judul utama dan judul tab browser menjadi "One community, every layer of technology stack"; teks About disesuaikan.
 - **v1.5** (25 Desember 2026): About Us dan Contact Us diganti menjadi About dan Contact; judul tab browser menjadi "DikodeWorks - Professional community of IT practitioners"; logo Onno Center tertaut ke http://onnocenter.or.id.
 - **v1.4** (25 Desember 2026): bagian Contributors dengan logo Onno Center International.
 - **v1.3** (25 Desember 2026): kalimat pengenalan komunitas di bawah judul utama; titik merah berkedip di akhir judul utama.
