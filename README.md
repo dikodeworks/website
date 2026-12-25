@@ -33,3 +33,11 @@ Lalu buka <http://localhost:8000>.
 ## Deploy
 
 Setiap push ke branch `main` otomatis dipublikasikan ke GitHub Pages lewat `.github/workflows/static.yml`. Semua file di repo ini ikut terunggah, jadi jangan simpan data rahasia di sini.
+
+## Versi
+
+Versi ditulis di pesan commit, misalnya `v1.2`.
+
+- **v1.2** (25 Desember 2026): penjelasan Infrastructure kini mencakup cloud dan on-premise; riwayat versi ditambahkan di README.
+- **v1.1** (25 Desember 2026): Network Infrastructure diganti menjadi Infrastructure, Software Engineering menjadi Apps Developer.
+- **v1.0** (25 Desember 2026): label Our Expertise bisa diklik, dengan sorotan merah soft dan balon penjelasan.
