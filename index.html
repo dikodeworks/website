@@ -418,14 +418,22 @@
     body { position: relative; background: #ffffff; }
     .dot-field { position: absolute; top: 0; left: 0; z-index: -1; pointer-events: none; }
     .hero { background: transparent; }
-    /* Menu transparan 50%; blur hanya saat di-scroll supaya logo tetap terbaca */
-    header.site { background: rgba(240, 240, 240, .5); -webkit-backdrop-filter: none; backdrop-filter: none; }
-    header.site.scrolled { -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+    /* Menu transparan 75%; blur sama dengan kotak About Us & Contact Us */
+    header.site { background: rgba(200, 200, 200, .25); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
     /* Ikon media sosial di menu atas */
     .social { display: flex; align-items: center; gap: 4px; }
     .social a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; color: #111111; }
     .social a:hover { background: #ededed; }
     .social svg { width: 22px; height: 22px; }
+    /* About Us & Contact Us: kotak melayang seperti menu atas, transparan 75% */
+    .contact { background: transparent; padding: 0 0 16px; }
+    .contact-grid { padding: 32px 24px; border-radius: 16px; background: rgba(200, 200, 200, .25); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+    .contact .contact-about p, .contact .contact-note { color: #333333; }
+    footer.site-footer { background: transparent; }
+    .foot-bottom { border-top: 0; padding: 0 0 16px; }
+    @media (max-width: 760px) {
+      .contact-grid { width: calc(100% - 32px); padding: 24px 18px; }
+    }
 </style>
 </head>
 <body>
@@ -511,12 +519,6 @@
       document.getElementById('year').textContent = new Date().getFullYear();
     }
 
-    /* ---------- Menu: blur saat di-scroll ---------- */
-    const siteHeader = document.querySelector('header.site');
-    const syncHeader = () => siteHeader.classList.toggle('scrolled', window.scrollY > 8);
-    window.addEventListener('scroll', syncHeader, { passive: true });
-    syncHeader();
-
     /* ---------- Latar titik bergelombang ---------- */
     (function () {
       const canvas = document.getElementById('dot-field');
@@ -553,7 +555,7 @@
       function resize() {
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         w = document.documentElement.clientWidth;
-        h = contact.offsetTop;
+        h = contact.offsetTop + contact.offsetHeight; /* titik juga terlihat di balik kotak kontak */
         cy = title.offsetTop + title.offsetHeight / 2;
         rx = Math.min(w * .5, 520);
         canvas.width = w * dpr; canvas.height = h * dpr;
