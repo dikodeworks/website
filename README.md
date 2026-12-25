@@ -18,7 +18,7 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), deng
 - **Top menu dan kotak About / Contact**: sudut membulat 16px, warna soft smoke transparan 90% (`rgba(110, 118, 130, .1)`), blur 14px. Top menu tetap di atas layar saat halaman di-scroll.
 - **Area body**: panel putih transparan 50% (`rgba(255, 255, 255, .5)`), sejajar dengan kedua kotak di atas.
 - **Latar**: titik-titik bergelombang abu-abu dan merah, digambar dengan canvas.
-- **Animasi**: hanya gelombang titik di latar dan titik merah yang berkedip di logo, judul utama, dan judul bagian. Keduanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
+- **Animasi**: gelombang titik di latar, titik merah yang berkedip di logo, judul utama, dan judul bagian, serta judul tab browser yang berjalan. Semuanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
 - **Mobile**: ukuran huruf dan jarak lebih kecil di layar dengan lebar maksimal 760px.
 
 ## Menjalankan di komputer sendiri
@@ -39,6 +39,7 @@ Setiap push ke branch `main` otomatis dipublikasikan ke GitHub Pages lewat `.git
 
 Versi ditulis di pesan commit, misalnya `v1.2`.
 
+- **v1.9** (25 Desember 2026): judul tab browser berjalan dari kanan ke kiri.
 - **v1.8** (25 Desember 2026): kalimat di bawah judul utama menjadi "IT professional practitioners".
 - **v1.7** (25 Desember 2026): judul utama dan judul tab browser menjadi "One community, every layer of technology stack"; teks About disesuaikan.
 - **v1.5** (25 Desember 2026): About Us dan Contact Us diganti menjadi About dan Contact; judul tab browser menjadi "DikodeWorks - Professional community of IT practitioners"; logo Onno Center tertaut ke http://onnocenter.or.id.

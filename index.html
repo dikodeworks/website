@@ -695,6 +695,30 @@
       window.addEventListener('resize', place);
     })();
 
+    /* ---------- Judul tab berjalan dari kanan ke kiri ---------- */
+    (function () {
+      const full = document.title;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+      /* mesin pencari tetap membaca judul utuh */
+      if (/bot|crawl|spider/i.test(navigator.userAgent)) return;
+      /* spasi biasa di awal judul dibuang browser, jadi dipakai spasi tetap */
+      const chars = Array.from((full + '   •   ').replace(/ /g, '\u00a0'));
+      let pos = 0, timer = 0;
+      function step() {
+        pos = (pos + 1) % chars.length;
+        document.title = chars.slice(pos).concat(chars.slice(0, pos)).join('');
+      }
+      function sync() {
+        clearInterval(timer);
+        pos = 0;
+        document.title = full;
+        if (!document.hidden && !reduce.matches) timer = setInterval(step, 300);
+      }
+      document.addEventListener('visibilitychange', sync);
+      if (reduce.addEventListener) reduce.addEventListener('change', sync);
+      sync();
+    })();
+
     applyLang(currentLang);
   </script>
   <dialog class="popup" id="hubungi" aria-labelledby="hubungi-title">
