@@ -41,7 +41,7 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 88px; }
     body { margin: 0; color: var(--ink); background: var(--paper); font: 400 16px/1.65 var(--font-body); -webkit-font-smoothing: antialiased; }
     img, svg { display: block; max-width: 100%; }
     a { color: inherit; }
@@ -224,8 +224,6 @@
     .foot-grid { grid-template-columns: 1.4fr 1fr; }
     .foot-bottom { text-align: center; }
     /* Reveal */
-    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
-    .reveal.in { opacity: 1; transform: none; }
 
     @media (max-width: 960px) {
       .about, .contact-grid { grid-template-columns: 1fr; gap: 44px; }
@@ -248,7 +246,6 @@
     @media (max-width: 420px) { .lang { display: none; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-      .reveal { opacity: 1; transform: none; }
     }
   
     /* ===== Tema sederhana: putih, hitam, banyak ruang kosong ===== */
@@ -430,9 +427,25 @@
     .contact-grid { padding: 32px 24px; border-radius: 16px; background: rgba(110, 118, 130, .1); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
     .contact .contact-about p, .contact .contact-note { color: #333333; }
     footer.site-footer { background: transparent; }
+    /* Area body: batas kiri & kanan sejajar menu dan footer, putih transparan 90% */
+    .body-panel { flex: 1 0 auto; width: min(1160px, calc(100% - 48px)); margin: 100px auto 16px; border-radius: 16px; background: rgba(255, 255, 255, .1); }
+    .body-panel .hero { padding-top: 36px; }
     .foot-bottom { border-top: 0; padding: 0 0 16px; }
     @media (max-width: 760px) {
-      .contact-grid { width: calc(100% - 32px); padding: 24px 18px; }
+      .contact-grid { width: calc(100% - 32px); padding: 24px 18px; gap: 28px; }
+      .body-panel { width: calc(100% - 32px); margin: 84px auto 12px; }
+      .body-panel .hero { padding-top: 12px; }
+      .body-panel .expertise { padding: 48px 0 56px; }
+      .body-panel .wrap { width: calc(100% - 16px); }
+      /* Ukuran huruf versi mobile */
+      .brand { font-size: 21px; }
+      .hero-inner > #hero-title { font-size: clamp(16px, calc((100vw - 48px) / 12), 40px); }
+      .expertise h2, .contact h2 { font-size: 20px; }
+      .expertise-list { gap: 8px; }
+      .expertise-list li { font-size: 13px; padding: 8px 14px; }
+      .contact .contact-about p, .contact .contact-note, .contact-text-links { font-size: 15px; }
+      .contact .contact-about p, .contact .contact-note { margin-top: 10px; }
+      .foot-bottom { font-size: 13px; }
     }
 </style>
 </head>
@@ -451,6 +464,7 @@
   <canvas class="dot-field" id="dot-field" aria-hidden="true"></canvas>
 
   <main id="main">
+    <div class="body-panel">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <h1 id="hero-title"><span class="title-line">Resilient tech talent</span> <span class="title-line">for digital ecosystems</span></h1>
@@ -472,13 +486,15 @@
       </div>
     </section>
 
+    </div>
+
     <section class="section contact" id="kontak" aria-labelledby="kontak-title" style="scroll-margin-top:96px">
       <div class="wrap contact-grid">
-        <div class="contact-about reveal">
+        <div class="contact-about">
           <h2>About <span class="nowrap">Us<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
           <p>DikodeWorks is a professional community of IT practitioners working across automation, AI, infrastructure, software, and security. We learn by building, and we share what we know.</p>
         </div>
-        <div class="reveal">
+        <div>
           <h2 id="kontak-title">Contact <span class="nowrap">Us<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
           <p class="contact-note">We love to talk. Ask anything.</p>
           <div class="contact-text-links">
@@ -568,17 +584,6 @@
       resize();
       start();
     })();
-
-    /* ---------- Reveal on scroll ---------- */
-    const revealEls = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-      }, { threshold: 0.12 });
-      revealEls.forEach((el) => io.observe(el));
-    } else {
-      revealEls.forEach((el) => el.classList.add('in'));
-    }
 
     applyLang(currentLang);
   </script>
