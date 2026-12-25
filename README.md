@@ -1,1 +1,35 @@
-# website
+# DikodeWorks Website
+
+Website satu halaman untuk [DikodeWorks](https://dikodeworks.id/), komunitas profesional praktisi IT di bidang automation, AI, infrastruktur, software, dan security.
+
+Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), tanpa framework dan tanpa proses build.
+
+## Isi halaman
+
+- **Top menu**: logo DikodeWorks dan tautan YouTube.
+- **Judul utama**: "Resilient tech talent for digital ecosystems".
+- **Our Expertise**: Automation, Agentic AI, Network Infrastructure, Systems Administration, Developer Operation, Software Engineering, Cyber Security.
+- **About Us dan Contact Us**: profil singkat dan email contact@dikodeworks.id.
+
+## Desain
+
+- **Font**: Google Sans untuk semua teks, dimuat dari Google Fonts.
+- **Top menu dan kotak About Us / Contact Us**: sudut membulat 16px, warna soft smoke transparan 90% (`rgba(110, 118, 130, .1)`), blur 14px. Top menu tetap di atas layar saat halaman di-scroll.
+- **Area body**: panel putih transparan 50% (`rgba(255, 255, 255, .5)`), sejajar dengan kedua kotak di atas.
+- **Latar**: titik-titik bergelombang abu-abu dan merah, digambar dengan canvas.
+- **Animasi**: hanya gelombang titik di latar dan titik merah yang berkedip di logo dan judul bagian. Keduanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
+- **Mobile**: ukuran huruf dan jarak lebih kecil di layar dengan lebar maksimal 760px.
+
+## Menjalankan di komputer sendiri
+
+Buka `index.html` langsung di browser, atau jalankan server lokal:
+
+```sh
+python3 -m http.server 8000
+```
+
+Lalu buka <http://localhost:8000>.
+
+## Deploy
+
+Setiap push ke branch `main` otomatis dipublikasikan ke GitHub Pages lewat `.github/workflows/static.yml`. Semua file di repo ini ikut terunggah, jadi jangan simpan data rahasia di sini.
