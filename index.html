@@ -17,7 +17,7 @@
   <meta name="description" content="DikodeWorks is a community of technology practitioners offering bootcamps, workshops, and IT services: Automation, Agentic AI, Network Infrastructure, Systems Administration, Developer Operation, Software Engineering, and Cyber Security." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Google+Sans:wght@500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
   <style>
     :root {
@@ -36,8 +36,8 @@
       --soft: #f1f5fa;
       --radius: 14px;
       --shadow: 0 1px 2px rgba(15, 15, 14, .04), 0 8px 24px rgba(15, 15, 14, .06);
-      --font-head: 'Space Grotesk', 'Inter', system-ui, sans-serif;
-      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-head: 'Google Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-body: 'Google Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
     }
 
     * { box-sizing: border-box; }
@@ -76,7 +76,7 @@
     /* Header */
     header.site { position: sticky; top: 0; z-index: 50; background: rgba(250, 250, 247, .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
     .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
-    .brand { display: inline-flex; align-items: center; font-family: 'Google Sans', 'Product Sans', var(--font-head), sans-serif; font-weight: 600; font-size: 24px; line-height: 1; letter-spacing: -.02em; color: var(--ink); text-decoration: none; }
+    .brand { display: inline-flex; align-items: center; font-family: var(--font-head); font-weight: 600; font-size: 24px; line-height: 1; letter-spacing: -.02em; color: var(--ink); text-decoration: none; }
     .brand .logo-dot { width: .22em; height: .22em; margin-left: .08em; margin-top: .3em; }
     .brand .dot { color: var(--red); }
     header.site { position: sticky; }
@@ -172,7 +172,7 @@
     .contact-actions .btn > span:not(.material-symbols-outlined) { font-size: 16px; line-height: 1.2; }
     .contact .btn-outline { color: #f4f3ee; border-color: #55554f; background: transparent; }
     .contact .btn-outline:hover { background: #f4f3ee; color: var(--ink); border-color: #f4f3ee; }
-    .logo-word { display: inline-flex; align-items: center; margin-top: 20px; font-family: 'Google Sans', 'Product Sans', var(--font-head), sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -.02em; line-height: 1; color: #f4f3ee; }
+    .logo-word { display: inline-flex; align-items: center; margin-top: 20px; font-family: var(--font-head); font-weight: 600; font-size: 24px; letter-spacing: -.02em; line-height: 1; color: #f4f3ee; }
     .logo-dot { width: .22em; height: .22em; margin-left: .08em; margin-top: .3em; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 12px rgba(255, 59, 48, .7); animation: logo-blink 1.2s steps(2, start) infinite; }
     @keyframes logo-blink { to { visibility: hidden; } }
     @media (prefers-reduced-motion: reduce) { .logo-dot { animation: none; } }
