@@ -328,9 +328,6 @@
     .contact-mail { display: inline-flex; align-items: center; gap: 14px; margin-top: 28px; text-decoration: none; font-size: 17px; color: #555555; }
     .contact-mail:hover { color: #111111; }
     .contact-mail .contact-icon { width: 48px; height: 48px; flex: none; }
-    .chat-fab { position: fixed; right: 24px; bottom: 24px; width: 56px; height: 56px; border-radius: 50%; background: #111111; color: #ffffff; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); z-index: 60; transition: background-color .15s ease, transform .15s ease; }
-    .chat-fab:hover { background: #333333; transform: translateY(-2px); }
-    .chat-fab svg { width: 24px; height: 24px; }
       .contact-mail { padding: 8px 24px 8px 8px; border: 1px solid #e5e5e5; border-radius: 999px; background: #ffffff; box-shadow: 0 8px 30px rgba(0, 0, 0, .08); }
     .contact-mail:hover { border-color: #111111; }
     /* ===== Menu gaya cal.com (abu-abu, sudut membulat, tombol hitam) ===== */
@@ -385,7 +382,8 @@
     .contact .contact-note { margin-top: 16px; font-size: 16px; line-height: 1.6; color: #555555; max-width: none; white-space: nowrap; }
     @media (max-width: 1200px) { .contact .contact-note { white-space: normal; } }
     .contact-text-links { display: flex; flex-direction: column; align-items: flex-start; gap: 0; margin-top: 0; font-size: 17px; line-height: 1.6; }
-    .contact-text-links a { display: inline-flex; align-items: center; gap: 10px; color: #111111; font-weight: 500; text-decoration: none; }
+    .contact-text-links a { display: inline-flex; align-items: center; gap: 10px; color: #111111; font-weight: 500; text-decoration: none; transition: color .15s ease; }
+    @media (hover: hover) { .contact-text-links a:hover { color: #c9271b; } }
     .contact-text-links svg { width: 20px; height: 20px; flex: none; }
     .contact-text-links span { text-decoration: underline; text-underline-offset: 4px; }
     .contact-text-links a:hover span { text-decoration-thickness: 2px; }
@@ -583,6 +581,7 @@
           <p class="contact-note">We love to talk. Ask <span class="nowrap">anything. <svg class="smile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#ffcc33"/><circle cx="8.3" cy="9.6" r="1.5" fill="#3d2c00"/><path d="M13.6 10.2c.9-1.3 3.1-1.3 4.2 0" fill="none" stroke="#3d2c00" stroke-width="1.7" stroke-linecap="round"/><path d="M7 14.2c1.1 2 2.9 3.1 5 3.1s3.9-1.1 5-3.1" fill="none" stroke="#3d2c00" stroke-width="1.7" stroke-linecap="round"/></svg></span></p>
           <div class="contact-text-links">
             <a href="mailto:contact@dikodeworks.id" aria-label="Email contact@dikodeworks.id"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6.5L2 7"/></svg><span>contact@dikodeworks.id</span></a>
+            <a href="https://wa.me/6285167777963" target="_blank" rel="noopener" aria-label="Chat on WhatsApp +62 851-6777-7963"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6l-4 4V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/><path d="M7 10h10M7 14h6"/></svg><span>+62 851-6777-7963</span></a>
           </div>
         </div>
       </div>
@@ -594,8 +593,6 @@
       <p>&copy; <span id="year"></span> DikodeWorks. <span data-i18n="footer.rights">All rights reserved.</span></p>
     </div>
   </footer>
-
-  <a class="chat-fab" href="https://wa.me/6285167777963" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 8h8M8 12h5"/></svg></a>
 
   <script>
     const STRINGS = {
