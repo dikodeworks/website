@@ -14,7 +14,7 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), tanp
 ## Desain
 
 - **Font**: Google Sans untuk semua teks, dimuat dari Google Fonts.
-- **Top menu dan kotak About / Contact**: sudut membulat 16px, putih transparan dengan garis tepi tipis, blur 14px. Top menu tetap di atas layar saat halaman di-scroll.
+- **Top menu dan kotak About / Contact**: sudut membulat 16px, putih transparan dengan garis tepi tipis. Top menu tetap di atas layar saat halaman di-scroll.
 - **Our Expertise**: panel putih dengan garis tepi tipis, bayangan lembut, dan garis warna koral (`#e8705a`) ke navy (`#2e4670`) di kiri.
 - **Latar**: gradasi lembut koral, biru, dan persik yang bergerak pelan, hanya dengan CSS.
 - **Animasi**: gradasi di latar, judul utama yang disapu warna koral ke navy, baris Our Expertise yang muncul berurutan dan disapu cahaya, titik merah yang berkedip di logo, judul utama, dan judul bagian, serta judul tab browser yang berjalan. Semuanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
