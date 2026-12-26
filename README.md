@@ -2,23 +2,22 @@
 
 Website satu halaman untuk [DikodeWorks](https://dikodeworks.id/), komunitas profesional praktisi IT di bidang automation, AI, infrastruktur, software, dan security.
 
-Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), dengan gambar di folder `images`, tanpa framework dan tanpa proses build.
+Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), tanpa framework dan tanpa proses build.
 
 ## Isi halaman
 
 - **Top menu**: logo DikodeWorks, tautan [Bootcamp](https://bootcamp.dikodeworks.my.id), About (menuju bagian About, Contact, dan Location di bawah halaman), dan tautan YouTube.
-- **Judul utama**: "One community, every layer of technology stack.", dengan satu kalimat pengenalan komunitas di bawahnya.
-- **Our Expertise**: Automation, Agentic AI, Infrastructure, Systems Administration, Developer Operation, Apps Developer, Cyber Security. Tiap label menjadi merah saat disentuh kursor, dan jika diklik memunculkan balon penjelasan.
-- **Contributors**: Onno Center International, dengan logo di `images/onno-center.png`.
+- **Judul utama**: "One community, every layer of technology stack.", dengan kata "stack" di baris sendiri, dan satu kalimat pengenalan komunitas di bawahnya.
+- **Our Expertise**: Automation, Agentic AI, Infrastructure, Systems Administration, Developer Operation, Apps Developer, Cyber Security. Di layar lebar berada di kanan judul utama, di layar kecil di bawahnya. Tiap baris punya garis warna koral ke navy, dan jika diklik membuka penjelasannya; hanya satu yang terbuka. Daftar ini tampil tanpa judul.
 - **About, Contact, dan Location**: profil singkat, email contact@dikodeworks.id, nomor WhatsApp +62 851-6777-7963, dan Google Maps Margonda Depok.
 
 ## Desain
 
 - **Font**: Google Sans untuk semua teks, dimuat dari Google Fonts.
-- **Top menu dan kotak About / Contact**: sudut membulat 16px, warna soft smoke transparan 90% (`rgba(110, 118, 130, .1)`), blur 14px. Top menu tetap di atas layar saat halaman di-scroll.
-- **Area body**: panel putih transparan 50% (`rgba(255, 255, 255, .5)`), sejajar dengan kedua kotak di atas.
-- **Latar**: titik-titik bergelombang abu-abu dan merah, digambar dengan canvas.
-- **Animasi**: gelombang titik di latar, titik merah yang berkedip di logo, judul utama, dan judul bagian, serta judul tab browser yang berjalan. Semuanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
+- **Top menu dan kotak About / Contact**: sudut membulat 16px, putih transparan dengan garis tepi tipis, blur 14px. Top menu tetap di atas layar saat halaman di-scroll.
+- **Our Expertise**: panel putih dengan garis tepi tipis, bayangan lembut, dan garis warna koral (`#e8705a`) ke navy (`#2e4670`) di kiri.
+- **Latar**: gradasi lembut koral, biru, dan persik yang bergerak pelan, hanya dengan CSS.
+- **Animasi**: gradasi di latar, judul utama yang disapu warna koral ke navy, baris Our Expertise yang muncul berurutan dan disapu cahaya, titik merah yang berkedip di logo, judul utama, dan judul bagian, serta judul tab browser yang berjalan. Semuanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
 - **Mobile**: ukuran huruf dan jarak lebih kecil di layar dengan lebar maksimal 760px.
 
 ## Menjalankan di komputer sendiri

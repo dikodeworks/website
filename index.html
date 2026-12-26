@@ -393,11 +393,6 @@
     footer.site-footer { margin-top: auto; }
     /* Tentang DikodeWorks & Hubungi kami: rapatkan ke tepi atas band */
     .contact .logo-word, .contact h2 { margin-top: 0; }
-    /* Our Expertise */
-    .expertise { padding: 56px 0 72px; text-align: center; }
-    .expertise h2 { font-size: 24px; }
-    .expertise-list { list-style: none; margin: 24px auto 0; padding: 0; max-width: 820px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-    .expertise-list button { padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; font-weight: 500; font-size: 15px; line-height: 1.4; }
     /* Kontak selalu di paling bawah, menyatu dengan footer hak cipta */
     body > main { display: flex; flex-direction: column; }
     main > .contact { margin-top: auto; }
@@ -408,41 +403,49 @@
     /* Titik merah berkedip di akhir judul */
     .nowrap { white-space: nowrap; }
     .title-dot { display: inline-block; width: .18em; height: .18em; margin: 0 0 0 .08em; vertical-align: baseline; }
-    .expertise-list button { background: #ffffff; }
-    /* Latar minimalis nuansa AI: titik-titik bergelombang (digambar oleh script di bawah) */
-    body { position: relative; background: #ffffff; }
-    .dot-field { position: absolute; top: 0; left: 0; z-index: -1; pointer-events: none; }
+    /* Latar: gradasi koral dan navy yang bergerak pelan, senada dengan garis warna di daftar keahlian */
+    body { position: relative; isolation: isolate; background: #ffffff; }
+    body::before { content: ""; position: fixed; z-index: -1; inset: -20%; pointer-events: none; background: radial-gradient(42% 46% at 16% 22%, rgba(232, 112, 90, .20), transparent 100%), radial-gradient(46% 52% at 86% 30%, rgba(78, 122, 199, .20), transparent 100%), radial-gradient(44% 40% at 52% 96%, rgba(246, 190, 140, .18), transparent 100%); animation: drift 14s ease-in-out infinite alternate; }
+    @keyframes drift { from { transform: translate(-6%, -4%) scale(1.05); } to { transform: translate(6%, 5%) scale(1.15); } }
+    @media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
     .hero { background: transparent; }
-    /* Menu soft smoke, transparan 90%; blur sama dengan kotak About & Contact */
-    header.site { background: rgba(110, 118, 130, .1); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+    /* Menu putih transparan; blur sama dengan kotak About & Contact */
+    header.site { background: rgba(255, 255, 255, .6); box-shadow: inset 0 0 0 1px rgba(46, 70, 112, .1); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
     /* Ikon media sosial di menu atas */
     .social { display: flex; align-items: center; gap: 4px; }
     .social a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; color: #111111; }
     .social a:hover { background: #ededed; }
     .social .menu-link { width: auto; padding: 0 12px; font-size: 16px; font-weight: 500; text-decoration: none; }
     .social svg { width: 22px; height: 22px; }
-    /* Our Expertise: merah saat disentuh kursor, klik untuk membuka balon penjelasan */
-    .expertise-list { position: relative; }
-    .expertise-list button { font-family: inherit; color: #111111; cursor: pointer; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
-    .expertise-list button[aria-expanded="true"] { background: #ff9a92; border-color: #ff9a92; color: #111111; }
-    @media (hover: hover) { .expertise-list button:hover { background: #ff9a92; border-color: #ff9a92; color: #111111; } }
-    .expertise-list button:focus-visible { outline: 2px solid #d92d20; outline-offset: 3px; }
-    .exp-bubble { position: absolute; z-index: 10; width: min(340px, 100%); padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; background: #ffffff; box-shadow: 0 12px 32px rgba(17, 17, 17, .14); text-align: left; }
-    .exp-bubble::before { content: ""; position: absolute; top: -7px; left: var(--arrow, 50%); width: 12px; height: 12px; margin-left: -6px; background: #ffffff; border: solid var(--line); border-width: 1px 0 0 1px; transform: rotate(45deg); }
-    .exp-bubble strong { display: block; font-size: 15px; font-weight: 600; color: #111111; }
-    .exp-bubble p { margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #333333; }
-    /* Contributors */
-    .body-panel .expertise { padding-bottom: 40px; }
-    .contributors { padding: 0 0 40px; text-align: center; }
-    .contributors h2 { font-size: 24px; }
-    .contributor { margin: 12px 0 0; }
-    .contributor a { display: inline-block; border-radius: 10px; }
-    .contributor a:focus-visible { outline: 2px solid #d92d20; outline-offset: 3px; }
-    .contributor img { width: 210px; height: auto; margin: 0 auto; }
-    .contributor figcaption { margin-top: 4px; font-size: 15px; font-weight: 500; color: #111111; }
-    /* About & Contact: kotak melayang seperti menu atas, soft smoke, transparan 90% */
+    /* Our Expertise: panel putih dengan garis warna koral ke navy; klik satu baris untuk membuka penjelasannya */
+    .expertise { padding: 40px 0; }
+    .body-panel .expertise .wrap { width: 100%; max-width: 640px; border-radius: 16px; overflow: hidden; background: #ffffff; box-shadow: 0 0 0 1px #e1e2e5, 0 24px 60px rgba(46, 70, 112, .1); }
+    .expertise-list { list-style: none; margin: 0; padding: 0; }
+    .expertise-list li { background: linear-gradient(to right, color-mix(in oklab, #e8705a, #2e4670 calc(var(--i) * 16.6%)) 7px, transparent 7px); }
+    .expertise-list li + li { border-top: 1px solid #e1e2e5; }
+    .expertise-list summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 8px 24px; font-size: 16px; font-weight: 600; line-height: 1.4; color: #111111; list-style: none; cursor: pointer; transition: background-color .15s ease; }
+    .expertise-list summary::-webkit-details-marker { display: none; }
+    .expertise-list summary::after { content: ""; flex: none; width: 12px; height: 12px; background: linear-gradient(#7d8086, #7d8086) center / 100% 2px no-repeat, linear-gradient(#7d8086, #7d8086) center / 2px 100% no-repeat; transition: transform .2s ease; }
+    .expertise-list details[open] summary::after { background-size: 100% 2px, 0 0; }
+    @media (hover: hover) { .expertise-list summary:hover { background: rgba(46, 70, 112, .06); } }
+    .expertise-list summary:focus-visible { outline: 2px solid #d92d20; outline-offset: -3px; }
+    .expertise-list p { margin: 0; padding: 6px 52px 16px 24px; font-size: 15px; line-height: 1.55; color: #333333; }
+    /* Gerak: judul naik lalu disapu warna koral ke navy; baris muncul berurutan dan disapu cahaya; penjelasan muncul halus */
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-inner > #hero-title { padding-bottom: .14em; /* ruang ekor huruf g dan y */ color: transparent; background: linear-gradient(100deg, #111111 42%, #d9573f 47%, #7a5070 51%, #2e4670 55%, #111111 60%) 100% 0 / 300% 100% no-repeat; -webkit-background-clip: text; background-clip: text; animation: row-in .6s cubic-bezier(.2, .7, .3, 1) backwards, sweep 7s ease-in-out 1s infinite; }
+      .hero-inner > .hero-note { animation: row-in .6s cubic-bezier(.2, .7, .3, 1) .15s backwards; }
+      .expertise-list { position: relative; }
+      .expertise-list li { animation: row-in .5s cubic-bezier(.2, .7, .3, 1) calc(var(--i) * 70ms) backwards; }
+      .expertise-list::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(transparent 35%, rgba(255, 255, 255, .85) 50%, transparent 65%) 0 0 / 7px 100% no-repeat, linear-gradient(transparent 32%, rgba(232, 112, 90, .13) 47%, rgba(78, 122, 199, .13) 53%, transparent 68%); animation: glint 4.5s ease-in-out .9s infinite backwards; }
+      .expertise-list details[open] p { animation: text-in .3s ease-out; }
+    }
+    @keyframes row-in { from { opacity: 0; transform: translateY(14px); } }
+    @keyframes sweep { 60%, to { background-position: 0 0; } }
+    @keyframes glint { from { transform: translateY(-100%); } 70%, to { transform: translateY(100%); } }
+    @keyframes text-in { from { opacity: 0; transform: translateY(-6px); } }
+    /* About & Contact: kotak melayang seperti menu atas */
     .contact { background: transparent; padding: 0 0 16px; }
-    .contact-grid { padding: 32px 24px; border-radius: 16px; background: rgba(110, 118, 130, .1); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+    .contact-grid { padding: 32px 24px; border-radius: 16px; background: rgba(255, 255, 255, .6); box-shadow: inset 0 0 0 1px rgba(46, 70, 112, .1); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
     .contact .contact-about p, .contact .contact-note { color: #333333; }
     /* Teks About menurun: tiap baris lebih pendek dari baris di atasnya */
     .contact .contact-about p { max-width: none; }
@@ -466,8 +469,8 @@
     @media (max-width: 344px) { .br-m, .br-all { display: none; } }
     .contact-note .smile { display: inline-block; width: 1.25em; height: 1.25em; margin-left: 2px; vertical-align: -.25em; }
     footer.site-footer { background: transparent; }
-    /* Area body: batas kiri & kanan sejajar menu dan footer, putih transparan 50% */
-    .body-panel { flex: 1 0 auto; width: min(1160px, calc(100% - 48px)); margin: 100px auto 16px; border-radius: 16px; background: rgba(255, 255, 255, .5); }
+    /* Area body: batas kiri & kanan sejajar menu dan footer */
+    .body-panel { flex: 1 0 auto; width: min(1160px, calc(100% - 48px)); margin: 100px auto 16px; }
     .body-panel .hero { padding-top: 36px; }
     .body-panel .wrap { width: calc(100% - 16px); }
     .hero-inner > .hero-note { max-width: 34em; margin: 0 auto; font-size: 18px; line-height: 1.6; color: #333333; text-wrap: balance; }
@@ -476,11 +479,9 @@
       .contact-grid { width: calc(100% - 32px); padding: 24px 18px; gap: 28px; }
       .body-panel { width: calc(100% - 32px); margin: 84px auto 12px; }
       .body-panel .hero { padding-top: 12px; }
-      .body-panel .expertise { padding: 48px 0 32px; }
-      .contributors { padding-bottom: 28px; }
-      .contributors h2 { font-size: 20px; }
-      .contributor img { width: 170px; }
-      .contributor figcaption { font-size: 13px; }
+      .expertise { padding: 32px 0; }
+      .expertise-list summary { padding: 8px 18px; font-size: 15px; }
+      .expertise-list p { padding: 6px 44px 14px 18px; font-size: 14px; }
       /* Ukuran huruf versi mobile */
       .brand { font-size: 21px; }
       .nav { gap: 8px; }
@@ -490,16 +491,23 @@
       .hero-inner > #hero-title { margin: 20px auto 12px; }
       .hero-inner > .hero-note { font-size: clamp(14px, 4vw, 15px); }
       .body-panel .hero { padding-bottom: 0; }
-      .expertise h2, .contact h2 { font-size: 20px; }
-      .expertise-list { gap: 8px; }
-      .exp-bubble { padding: 14px 16px; }
-      .exp-bubble strong, .exp-bubble p { font-size: 14px; }
-      .expertise-list button { font-size: 13px; padding: 8px 14px; }
+      .contact h2 { font-size: 20px; }
       .contact .contact-about p, .contact .contact-note, .contact-text-links { font-size: 15px; }
       .contact .contact-about p, .contact .contact-note { margin-top: 10px; }
       .contact-map { width: 100%; height: 72px; margin-top: 10px; }
       .contact .contact-about p { font-size: clamp(13px, calc((100vw - 68px) / 21.2), 15px); }
       .foot-bottom { font-size: 13px; }
+    }
+    /* Layar lebar: judul di kiri, Our Expertise di kanan */
+    @media (min-width: 961px) {
+      .intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: start; padding: clamp(40px, calc(50vh - 352px), 200px) 0; } /* 352px: setengah tinggi menu, daftar tertutup, dan footer */
+      .body-panel .intro .wrap { width: 100%; }
+      .body-panel .intro .hero { display: grid; align-content: center; min-height: 342px; padding: 0 0 0 24px; text-align: left; } /* setinggi daftar tertutup, supaya judul tidak bergeser saat baris dibuka */
+      .intro .hero-inner > #hero-title { margin: 0 0 24px; font-size: clamp(44px, 4.6vw, 60px); text-wrap: balance; }
+      .intro .title-line:not(:last-child) { display: inline; white-space: normal; }
+      .intro .hero-inner > .hero-note { margin: 0; }
+      .intro .hero-note br { display: none; }
+      .intro .expertise { padding: 0; }
     }
     /* Ponsel sempit: kecilkan logo dan menu supaya muat satu baris */
     @media (max-width: 374px) {
@@ -523,62 +531,31 @@
     </div>
   </header>
 
-  <canvas class="dot-field" id="dot-field" aria-hidden="true"></canvas>
-
   <main id="main">
     <div class="body-panel">
+    <div class="intro">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <h1 id="hero-title"><span class="title-line">One community, every layer</span> <span class="title-line">of technology stack<span class="logo-dot title-dot" aria-hidden="true"></span></span></h1>
+        <h1 id="hero-title"><span class="title-line">One community,</span> <span class="title-line">every layer&nbsp;of technology</span> <span class="title-line">stack<span class="logo-dot title-dot" aria-hidden="true"></span></span></h1>
         <p class="hero-note">We are a circle of IT professional practitioners who stay curious,<br /> build together, and help each other grow.</p>
       </div>
     </section>
 
-    <section class="expertise" id="expertise" aria-labelledby="expertise-title">
+    <section class="expertise" id="expertise" aria-label="Our Expertise">
       <div class="wrap">
-        <h2 id="expertise-title">Our <span class="nowrap">Expertise<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
         <ul class="expertise-list">
-          <li>
-            <button type="button" aria-expanded="false" aria-controls="exp-1">Automation</button>
-            <div class="exp-bubble" id="exp-1" hidden><strong>Automation</strong><p>We connect apps and routine tasks into workflows that run on their own, so people can spend less time on repetitive work.</p></div>
-          </li>
-          <li>
-            <button type="button" aria-expanded="false" aria-controls="exp-2">Agentic AI</button>
-            <div class="exp-bubble" id="exp-2" hidden><strong>Agentic AI</strong><p>AI agents that can plan, use tools, and complete multi-step tasks, with people staying in control of the important decisions.</p></div>
-          </li>
-          <li>
-            <button type="button" aria-expanded="false" aria-controls="exp-3">Infrastructure</button>
-            <div class="exp-bubble" id="exp-3" hidden><strong>Infrastructure</strong><p>Designing, building, and maintaining cloud and on-premise infrastructure, from networks and servers to storage, so every service stays stable.</p></div>
-          </li>
-          <li>
-            <button type="button" aria-expanded="false" aria-controls="exp-4">Systems Administration</button>
-            <div class="exp-bubble" id="exp-4" hidden><strong>Systems Administration</strong><p>Setting up and looking after servers, operating systems, and user access, including updates, backups, and monitoring.</p></div>
-          </li>
-          <li>
-            <button type="button" aria-expanded="false" aria-controls="exp-5">Developer Operation</button>
-            <div class="exp-bubble" id="exp-5" hidden><strong>Developer Operation</strong><p>Bringing development and operations together with CI/CD, containers, and infrastructure as code for faster, safer releases.</p></div>
-          </li>
-          <li>
-            <button type="button" aria-expanded="false" aria-controls="exp-6">Apps Developer</button>
-            <div class="exp-bubble" id="exp-6" hidden><strong>Apps Developer</strong><p>Building web apps, APIs, and internal tools with clean code that is tested and easy to maintain.</p></div>
-          </li>
-          <li>
-            <button type="button" aria-expanded="false" aria-controls="exp-7">Cyber Security</button>
-            <div class="exp-bubble" id="exp-7" hidden><strong>Cyber Security</strong><p>Protecting systems and data by finding weak points early, hardening configurations, and preparing for incidents.</p></div>
-          </li>
+          <li style="--i:0"><details name="expertise"><summary>Automation</summary><p>We connect apps and routine tasks into workflows that run on their own, so people can spend less time on repetitive work.</p></details></li>
+          <li style="--i:1"><details name="expertise"><summary>Agentic AI</summary><p>AI agents that can plan, use tools, and complete multi-step tasks, with people staying in control of the important decisions.</p></details></li>
+          <li style="--i:2"><details name="expertise"><summary>Infrastructure</summary><p>Designing, building, and maintaining cloud and on-premise infrastructure, from networks and servers to storage, so every service stays stable.</p></details></li>
+          <li style="--i:3"><details name="expertise"><summary>Systems Administration</summary><p>Setting up and looking after servers, operating systems, and user access, including updates, backups, and monitoring.</p></details></li>
+          <li style="--i:4"><details name="expertise"><summary>Developer Operation</summary><p>Bringing development and operations together with CI/CD, containers, and infrastructure as code for faster, safer releases.</p></details></li>
+          <li style="--i:5"><details name="expertise"><summary>Apps Developer</summary><p>Building web apps, APIs, and internal tools with clean code that is tested and easy to maintain.</p></details></li>
+          <li style="--i:6"><details name="expertise"><summary>Cyber Security</summary><p>Protecting systems and data by finding weak points early, hardening configurations, and preparing for incidents.</p></details></li>
         </ul>
       </div>
     </section>
 
-    <section class="contributors" id="contributors" aria-labelledby="contributors-title">
-      <div class="wrap">
-        <h2 id="contributors-title"><span class="nowrap">Contributors<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
-        <figure class="contributor">
-          <a href="http://onnocenter.or.id" target="_blank" rel="noopener"><img src="images/onno-center.png" width="849" height="376" alt="Onno Center International" /></a>
-          <figcaption>Onno Center International</figcaption>
-        </figure>
-      </div>
-    </section>
+    </div>
 
     </div>
 
@@ -586,7 +563,7 @@
       <div class="wrap contact-grid">
         <div class="contact-about">
           <h2><span class="nowrap">About<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
-          <p>DikodeWorks is one community for every layer <br class="br-m" />of the technology stack, <br class="br-d" />from automation, AI, <br class="br-m" />and infrastructure to apps and security. <br class="br-all" />We learn by building, and we share <br class="br-m" />what we know.</p>
+          <p>DikodeWorks is one community for every layer <br class="br-m" />of technology, <br class="br-d" />from automation, AI, <br class="br-m" />and infrastructure to apps and security. <br class="br-all" />We learn by building, and we share <br class="br-m" />what we know.</p>
         </div>
         <div>
           <h2 id="kontak-title"><span class="nowrap">Contact<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
@@ -632,95 +609,6 @@
       });
       document.getElementById('year').textContent = new Date().getFullYear();
     }
-
-    /* ---------- Latar titik bergelombang ---------- */
-    (function () {
-      const canvas = document.getElementById('dot-field');
-      const ctx = canvas.getContext('2d');
-      const contact = document.getElementById('kontak');
-      const title = document.getElementById('hero-title');
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-      const GAP = 24;
-      let w = 0, h = 0, cy = 0, rx = 1, raf = 0;
-
-      function draw(ms) {
-        const t = ms / 1000;
-        ctx.clearRect(0, 0, w, h);
-        for (let y = GAP / 2; y < h + GAP; y += GAP) {
-          for (let x = (w / 2) % GAP; x < w + GAP; x += GAP) {
-            const wave = (Math.sin(x * .007 + t * 1.3) + Math.sin(y * .011 - t * 1.1) + Math.sin((x + y) * .006 + t * .9)) / 3;
-            const peak = Math.max(0, wave - .15) / .85;
-            /* lebih samar di belakang judul supaya teks tetap jelas */
-            const dx = (x - w / 2) / rx, dy = (y - cy) / 130;
-            const fade = .22 + .78 * Math.min(1, dx * dx + dy * dy);
-            const px = x + Math.cos(t * .9 + y * .012) * 4, py = y + wave * 9;
-            ctx.beginPath();
-            ctx.arc(px, py, 1.1 + peak * 1.5, 0, 6.2832);
-            ctx.globalAlpha = fade * (peak > 0 ? 1 - peak : 1);
-            ctx.fillStyle = '#c9c9c9';
-            ctx.fill();
-            if (peak > 0) { ctx.globalAlpha = fade * Math.min(.8, peak * 1.2); ctx.fillStyle = '#ff3b30'; ctx.fill(); }
-          }
-        }
-        ctx.globalAlpha = 1;
-      }
-      function loop(ms) { draw(ms); raf = requestAnimationFrame(loop); }
-      function start() { cancelAnimationFrame(raf); if (reduce.matches) draw(0); else raf = requestAnimationFrame(loop); }
-      function resize() {
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        w = document.documentElement.clientWidth;
-        h = contact.offsetTop + contact.offsetHeight; /* titik juga terlihat di balik kotak kontak */
-        cy = title.offsetTop + title.offsetHeight / 2;
-        rx = Math.min(w * .5, 520);
-        canvas.width = w * dpr; canvas.height = h * dpr;
-        canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        draw(reduce.matches ? 0 : performance.now());
-      }
-      if ('ResizeObserver' in window) new ResizeObserver(resize).observe(document.body);
-      window.addEventListener('resize', resize);
-      if (reduce.addEventListener) reduce.addEventListener('change', start);
-      resize();
-      start();
-    })();
-
-    /* ---------- Our Expertise: balon penjelasan ---------- */
-    (function () {
-      const list = document.querySelector('.expertise-list');
-      let active = null;
-      const bubbleOf = (btn) => document.getElementById(btn.getAttribute('aria-controls'));
-      function place() {
-        if (!active) return;
-        const bubble = bubbleOf(active);
-        const box = list.getBoundingClientRect(), b = active.getBoundingClientRect();
-        const center = b.left - box.left + b.width / 2;
-        const left = Math.max(0, Math.min(center - bubble.offsetWidth / 2, box.width - bubble.offsetWidth));
-        bubble.style.left = left + 'px';
-        bubble.style.top = (b.bottom - box.top + 12) + 'px';
-        bubble.style.setProperty('--arrow', (center - left) + 'px');
-      }
-      function close() {
-        if (!active) return;
-        active.setAttribute('aria-expanded', 'false');
-        bubbleOf(active).hidden = true;
-        active = null;
-      }
-      document.addEventListener('click', (e) => {
-        if (e.target.closest('.exp-bubble')) return;
-        const btn = e.target.closest('.expertise-list button');
-        const same = btn === active;
-        close();
-        if (!btn || same) return;
-        active = btn;
-        btn.setAttribute('aria-expanded', 'true');
-        bubbleOf(btn).hidden = false;
-        place();
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && active) { const btn = active; close(); btn.focus(); }
-      });
-      window.addEventListener('resize', place);
-    })();
 
     /* ---------- Judul tab berjalan dari kanan ke kiri ---------- */
     (function () {
