@@ -11,6 +11,7 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), deng
 - **Our Expertise**: Automation, Agentic AI, Infrastructure, Systems Administration, Developer Operation, Apps Developer, Cyber Security. Tiap label menjadi merah saat disentuh kursor, dan jika diklik memunculkan balon penjelasan.
 - **Contributors**: Onno Center International, dengan logo di `images/onno-center.png`.
 - **About dan Contact**: profil singkat dan email contact@dikodeworks.id.
+- **Tombol chat**: ikon di pojok kanan bawah, menuju WhatsApp +62 851-6777-7963.
 
 ## Desain
 
