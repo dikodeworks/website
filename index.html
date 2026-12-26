@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; img-src 'self' data:" />
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://www.google.com; img-src 'self' data:" />
   <link rel="canonical" href="https://dikodeworks.id/" />
   <script>
     /* Clean URL (web only): /index.html → /. Skipped for file:// previews. */
@@ -447,8 +447,19 @@
     /* Teks About menurun: tiap baris lebih pendek dari baris di atasnya */
     .contact .contact-about p { max-width: none; }
     .br-m { display: none; }
+    .contact-map { width: 240px; height: 80px; margin-top: 16px; border-radius: 8px; overflow: hidden; } /* setinggi 3 baris Contact */
+    .contact-map iframe { display: block; width: 150%; height: 150%; border: 0; transform: scale(.66667); transform-origin: 0 0; }
+    @media (min-width: 961px) {
+      .contact-grid { grid-template-columns: auto auto auto; justify-content: space-between; gap: 28px; }
+    }
+    /* Tablet: About satu baris penuh, Contact dan Location berdampingan di bawahnya */
+    @media (min-width: 620px) and (max-width: 960px) {
+      .contact-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+      .contact-about { grid-column: 1 / -1; }
+    }
     @media (min-width: 961px) and (max-width: 1200px) {
-      .contact-grid { grid-template-columns: 1.8fr 1fr; }
+      .br-m { display: inline; }
+      .br-d { display: none; }
       .contact .contact-about p { font-size: 16px; }
     }
     @media (max-width: 619px) { .br-m { display: inline; } .br-d { display: none; } }
@@ -486,6 +497,7 @@
       .expertise-list button { font-size: 13px; padding: 8px 14px; }
       .contact .contact-about p, .contact .contact-note, .contact-text-links { font-size: 15px; }
       .contact .contact-about p, .contact .contact-note { margin-top: 10px; }
+      .contact-map { width: 100%; height: 72px; margin-top: 10px; }
       .contact .contact-about p { font-size: clamp(13px, calc((100vw - 68px) / 21.2), 15px); }
       .foot-bottom { font-size: 13px; }
     }
@@ -583,6 +595,10 @@
             <a href="mailto:contact@dikodeworks.id" aria-label="Email contact@dikodeworks.id"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6.5L2 7"/></svg><span>contact@dikodeworks.id</span></a>
             <a href="https://wa.me/6285167777963" target="_blank" rel="noopener" aria-label="Chat on WhatsApp +62 851-6777-7963"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6l-4 4V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/><path d="M7 10h10M7 14h6"/></svg><span>+62 851-6777-7963</span></a>
           </div>
+        </div>
+        <div>
+          <h2><span class="nowrap">Location<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
+          <div class="contact-map"><iframe src="https://www.google.com/maps?q=Jalan+Margonda+Raya,+Depok&amp;z=14&amp;output=embed" title="Map of Margonda, Depok" loading="lazy"></iframe></div>
         </div>
       </div>
     </section>

@@ -6,11 +6,11 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), deng
 
 ## Isi halaman
 
-- **Top menu**: logo DikodeWorks, tautan [Bootcamp](https://bootcamp.dikodeworks.my.id), About (menuju bagian About dan Contact di bawah halaman), dan tautan YouTube.
+- **Top menu**: logo DikodeWorks, tautan [Bootcamp](https://bootcamp.dikodeworks.my.id), About (menuju bagian About, Contact, dan Location di bawah halaman), dan tautan YouTube.
 - **Judul utama**: "One community, every layer of technology stack.", dengan satu kalimat pengenalan komunitas di bawahnya.
 - **Our Expertise**: Automation, Agentic AI, Infrastructure, Systems Administration, Developer Operation, Apps Developer, Cyber Security. Tiap label menjadi merah saat disentuh kursor, dan jika diklik memunculkan balon penjelasan.
 - **Contributors**: Onno Center International, dengan logo di `images/onno-center.png`.
-- **About dan Contact**: profil singkat, email contact@dikodeworks.id, dan nomor WhatsApp +62 851-6777-7963.
+- **About, Contact, dan Location**: profil singkat, email contact@dikodeworks.id, nomor WhatsApp +62 851-6777-7963, dan Google Maps Margonda Depok.
 
 ## Desain
 
