@@ -435,7 +435,7 @@
     @media (hover: hover) { .expertise-list summary:hover { background: rgba(46, 70, 112, .06); } }
     .expertise-list summary:focus-visible { outline: 2px solid #d92d20; outline-offset: -3px; }
     .expertise-list p { margin: 0; padding: 6px 52px 16px 24px; font-size: 15px; line-height: 1.55; color: #333333; }
-    /* Gerak: judul naik lalu disapu warna koral ke navy; baris muncul berurutan dan disapu cahaya; penjelasan muncul halus */
+    /* Gerak: judul naik lalu disapu warna koral ke navy; baris muncul berurutan; penjelasan muncul halus */
     @media (prefers-reduced-motion: no-preference) {
       .hero-inner > #hero-title { padding-bottom: .14em; /* ruang ekor huruf g dan y */ position: relative; overflow: hidden; animation: row-in .6s cubic-bezier(.2, .7, .3, 1) backwards; }
       /* Jendela bergeser ke kanan, salinan judul di dalamnya bergeser balik: warna menyapu huruf tanpa menggambar ulang tiap frame */
@@ -444,16 +444,13 @@
       .sweep > span { color: transparent; background: linear-gradient(100deg, #d9573f 5%, #7a5070 45%, #2e4670 85%); -webkit-background-clip: text; background-clip: text; animation-name: sweep-back; }
       .sweep .logo-dot { animation: none; visibility: hidden; }
       .hero-inner > .hero-note { animation: row-in .6s cubic-bezier(.2, .7, .3, 1) .15s backwards; }
-      .expertise-list { position: relative; }
       .expertise-list li { animation: row-in .5s cubic-bezier(.2, .7, .3, 1) calc(var(--i) * 70ms) backwards; }
-      .expertise-list::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(transparent 35%, rgba(255, 255, 255, .85) 50%, transparent 65%) 0 0 / 7px 100% no-repeat, linear-gradient(transparent 32%, rgba(232, 112, 90, .13) 47%, rgba(78, 122, 199, .13) 53%, transparent 68%); animation: glint 4.5s ease-in-out .9s infinite backwards; }
       .expertise-list details[open] p { animation: text-in .3s ease-out; }
     }
     @keyframes row-in { from { opacity: 0; transform: translateY(14px); } }
     @keyframes sweep { from { transform: translateX(-100%); } 60%, to { transform: translateX(100%); } }
     @keyframes sweep-back { from { transform: translateX(100%); } 60%, to { transform: translateX(-100%); } }
     @media (prefers-reduced-motion: reduce) { .sweep { display: none; } }
-    @keyframes glint { from { transform: translateY(-100%); } 70%, to { transform: translateY(100%); } }
     @keyframes text-in { from { opacity: 0; transform: translateY(-6px); } }
     /* About & Contact: kotak melayang seperti menu atas */
     .contact { background: transparent; padding: 0 0 16px; }
