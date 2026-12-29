@@ -6,7 +6,7 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), dita
 
 ## Isi halaman
 
-- **Top menu**: logo DikodeWorks, tautan [Bootcamp](https://bootcamp.dikodeworks.my.id), [Event](https://event.dikodeworks.my.id), dan About (menuju bagian About, Contact, dan Social Media di bawah halaman).
+- **Top menu**: logo DikodeWorks, tautan [TiMu](https://timu.dikodeworks.my.id/) dan About (menuju bagian About, Contact, dan Social Media di bawah halaman).
 - **Judul utama**: "One community, every layer of technology stack.", dengan kata "stack" di baris sendiri, dan satu kalimat pengenalan komunitas di bawahnya.
 - **Our Expertise**: Systems Administration, Developer Operation, Apps Developer, Cyber Security, Infrastructure, Automation, Agentic AI. Di layar lebar berada di kanan judul utama, di layar kecil di bawahnya. Tiap baris punya garis warna koral ke navy, dan jika diklik membuka penjelasannya; hanya satu yang terbuka. Daftar ini tampil tanpa judul.
 - **About, Contact, dan Social Media**: profil singkat, email contact@dikodeworks.id, nomor WhatsApp +62 851-6777-7963, serta ajakan mengikuti Instagram, YouTube, dan TikTok untuk kabar kegiatan.
