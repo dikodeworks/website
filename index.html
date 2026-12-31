@@ -505,7 +505,7 @@
     }
     /* Layar lebar: judul di kiri, Our Expertise di kanan */
     @media (min-width: 961px) {
-      .intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: start; padding: clamp(40px, calc(50vh - 352px), 200px) 0; } /* 352px: setengah tinggi menu, daftar tertutup, dan footer */
+      .intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: start; padding: clamp(40px, calc(50vh - 426px), 200px) 0; } /* 426px: setengah tinggi menu, daftar tertutup, Our Products, dan footer */
       .body-panel .intro .wrap { width: 100%; }
       .body-panel .intro .hero { display: grid; align-content: center; min-height: 342px; padding: 0 0 0 24px; text-align: left; } /* setinggi daftar tertutup, supaya judul tidak bergeser saat baris dibuka */
       .intro .hero-inner > #hero-title { margin: 0 0 24px; font-size: clamp(44px, 4.6vw, 60px); text-wrap: balance; }
@@ -514,6 +514,15 @@
       .intro .hero-note br { display: none; }
       .intro .expertise { padding: 0; }
     }
+    /* Our Products: kotak di atas About & Contact */
+    .products { margin-bottom: 16px; align-items: center; }
+    .product { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #111111; }
+    .product img { flex: none; }
+    .product strong { display: block; font-size: 17px; font-weight: 600; line-height: 1.4; }
+    .product small { display: block; font-size: 14px; line-height: 1.4; color: #555555; }
+    .product:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+    @media (min-width: 961px) { .products { grid-template-columns: repeat(4, auto); } }
+    @media (max-width: 960px) { .products { gap: 20px 28px; } }
     /* Ponsel sempit: kecilkan logo dan menu supaya muat satu baris */
     @media (max-width: 374px) {
       .nav { padding: 0 4px 0 14px; gap: 4px; }
@@ -562,8 +571,17 @@
 
     </div>
 
-    <section class="section contact" id="kontak" aria-labelledby="kontak-title" style="scroll-margin-top:96px">
-      <div class="wrap contact-grid">
+    <section class="section contact" aria-labelledby="kontak-title">
+      <div class="wrap contact-grid products" role="group" aria-labelledby="products-title">
+        <div>
+          <h2 id="products-title"><span class="nowrap">Our Products<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
+          <p class="contact-note">Developed by DikodeWorks.</p>
+        </div>
+        <a class="product" href="https://timu.dikodeworks.my.id" target="_blank" rel="noopener"><img src="products/timu.svg" alt="" width="44" height="44" /><span><strong>Titik Temu</strong><small>Bootcamps and events</small></span></a>
+        <a class="product" href="https://dirimu.dikodeworks.my.id" target="_blank" rel="noopener"><img src="products/dirimu.svg" alt="" width="44" height="44" /><span><strong>Dirimu</strong><small>Self-reflection test</small></span></a>
+        <a class="product" href="https://garasiku.dikodeworks.my.id" target="_blank" rel="noopener"><img src="products/garasiku.svg" alt="" width="44" height="44" /><span><strong>Garasiku</strong><small>Vehicle care reminders</small></span></a>
+      </div>
+      <div class="wrap contact-grid" id="kontak" style="scroll-margin-top:96px">
         <div class="contact-about">
           <h2><span class="nowrap">About<span class="logo-dot title-dot" aria-hidden="true"></span></span></h2>
           <p>DikodeWorks is one community for every layer <br class="br-m" />of technology, <br class="br-d" />from automation, AI, <br class="br-m" />and infrastructure to apps and security. <br class="br-all" />We learn by building, and we share <br class="br-m" />what we know.</p>
