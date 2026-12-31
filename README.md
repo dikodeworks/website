@@ -17,7 +17,7 @@ Seluruh halaman ada di satu file, `index.html` (HTML, CSS, dan JavaScript), dita
 - **Top menu dan kotak About / Contact**: sudut membulat 16px, putih transparan dengan garis tepi tipis. Top menu tetap di atas layar saat halaman di-scroll.
 - **Our Expertise**: panel putih dengan garis tepi tipis, bayangan lembut, dan garis warna koral (`#e8705a`) ke navy (`#2e4670`) di kiri.
 - **Latar**: gradasi lembut koral, biru, dan persik yang bergerak pelan, hanya dengan CSS.
-- **Animasi**: gradasi di latar, judul utama yang disapu warna koral ke navy, baris Our Expertise yang muncul berurutan dan disapu cahaya, titik merah yang berkedip di logo, judul utama, dan judul bagian, serta judul tab browser yang berjalan. Semuanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
+- **Animasi**: gradasi di latar, judul utama yang disapu warna koral ke navy, baris Our Expertise yang muncul berurutan dan disapu cahaya, daftar Our Portfolio yang berjalan dari kanan ke kiri, titik merah yang berkedip di logo, judul utama, dan judul bagian, serta judul tab browser yang berjalan. Semuanya berhenti jika pengunjung mengaktifkan "reduce motion" di perangkatnya.
 - **Mobile**: ukuran huruf dan jarak lebih kecil di layar dengan lebar maksimal 760px.
 
 ## Menjalankan di komputer sendiri
